@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-041951-AF36-PrimorialGapsFromTheThirdCoverEvenValuesBelowTheMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "9921212c5437022dd3bbd5306a2428a9b4ca37520294b87c5199555ee84c6288",
+      "source": {
+        "revision": "a6b1f4396763fb3fd4b24709f737c7452e7b565d",
+        "path": "README.md",
+        "sha256": "b32a185ffa8e64b59e82b9d5c163fbe07d285c6d8da7ec1ed97c8af522ec34ff",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some Problems on Number Theory, printed p. 232 (PDF p. 8), first conjecture paragraph after equation (17), beginning “I thought for a while that the following conjecture is true.”",
+        "prior_credit": "Paul Erdős posed the conjecture and reported Lacampagne and Selfridge’s counterexample. For the sixth primorial, 30030, the largest gap is 22 and the even gap 20 is absent."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 3$ and every even integer $t$ with $0<t<J(n_k)$, there is an index $1\\le i<m$ such that $t=a_{i+1}-a_i$.",
+          "title": "Erdős’s conjecture on even gaps below the maximum for every primorial from the third onward",
+          "value": "Formalizing the conjecture fixes the starting index and the finite gap convention, so the reported counterexample at the sixth primorial can be checked against the exact historical claim."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 3$ 和每个满足 $0<t<J(n_k)$ 的偶整数 $t$，都存在下标 $1\\le i<m$，使得 $t=a_{i+1}-a_i$。",
+          "title": "埃尔德什关于从第三个素数连乘积起覆盖最大间隔以下所有正偶数的猜想",
+          "value": "形式化固定猜想的起始下标和有限列表的间隔定义，使第六个素数连乘积的反例能够对照原命题验证。"
+        }
+      }
+    }
+  }
 }
